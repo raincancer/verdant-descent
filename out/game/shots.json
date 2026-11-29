@@ -1,0 +1,8 @@
+{
+  "shots": [
+    { "name": "1-start.jpg", "shot": "start", "seed": 12345 },
+    { "name": "2-play.jpg", "shot": "play", "seed": 12345 },
+    { "name": "3-play2.jpg", "shot": "play", "seed": 67890 },
+    { "name": "4-end.jpg", "shot": "end", "seed": 12345 }
+  ]
+}
